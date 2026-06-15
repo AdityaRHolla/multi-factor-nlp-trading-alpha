@@ -1,4 +1,3 @@
-import os
 import pandas as pd
 from src.data_loader import fetch_stock_data, generate_mock_news_data
 from src.model import initialize_sentiment_analyzer, calculate_sentiment_scores
