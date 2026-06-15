@@ -1,0 +1,16 @@
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local user configurations and text files
+.venv/
+venv/
+ENV/
+env/
+
+# Data processing cache blocks (DO NOT PUSH SYSTEM DATA)
+data/raw/*.csv
+data/processed/*.csv
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
